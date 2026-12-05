@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Alvernia Quest · The Golden Degree</title><link rel="stylesheet" href="style.css"></head>
+<body>
+<main>
+<header><div class="crest" aria-hidden="true">◆</div><div><div class="eyebrow">ALVERNIA UNIVERSITY <span> / </span> READING, PA</div><h1>Alvernia Quest</h1></div><button id="mute" aria-pressed="false">♫ Sound on</button></header>
+<div class="layout">
+<section class="game" aria-label="Game">
+<div class="hud"><div><label>HEALTH</label><strong id="health" class="hearts"></strong></div><div><label>STAMINA</label><div class="meter"><i id="stamina"></i></div></div><div><label>PAW COINS</label><strong><em>●</em> <span id="coins">00</span></strong></div><div><label>BOSS BADGES</label><strong id="badges">0 / 5</strong></div></div>
+<div class="viewport"><canvas id="game" width="448" height="272" tabindex="0" aria-label="Alvernia Quest playfield"></canvas><div id="notice" role="status"></div><div id="victory" hidden><div>THE GOLDEN DEGREE</div><h2>You graduated!</h2><p>The Hill Campus is safe. Keep exploring to complete your collection.</p><button id="continue">Continue exploring</button></div></div>
+<div class="controls"><span><kbd>WASD</kbd> / <kbd>↑↓←→</kbd> Move</span><span><kbd>Space</kbd> Swing / interact</span><span><kbd>Shift</kbd> Sprint</span><span><kbd>E</kbd> Use item</span></div>
+<div class="touch" aria-label="Touch controls"><button data-key="arrowleft">←</button><button data-key="arrowup">↑</button><button data-key="arrowdown">↓</button><button data-key="arrowright">→</button><button data-key=" ">Swing</button><button data-key="shift">Sprint</button><button data-key="e">Item</button></div>
+</section>
+<aside>
+<section class="panel"><div class="section-title">CAMPUS MAP <span>✦</span></div><canvas id="map" width="160" height="103" aria-label="Campus minimap"></canvas><div class="location"><i></i><b id="location">The Quad</b></div></section>
+<section class="panel"><div class="section-title">THE GOLDEN DEGREE</div><p id="objective">Earn four campus badges to open the PLEX arena.</p><ul id="quests"></ul></section>
+<section class="panel collection"><div class="section-title">GOLDEN WOLF STARS</div><strong id="stars">0 <small>/ 100</small></strong><div class="meter"><i id="progress"></i></div><p id="milestone">20 stars · PEC dash sneakers</p></section>
+<section class="panel pack"><div class="section-title">BACKPACK <button id="equip" title="Switch equipped item">Switch</button></div><p id="inventory"></p></section>
+</aside>
+</div>
+<footer><span>THE HILL CAMPUS COLLECTION</span><span>Progress saves in this browser · <a href="https://www.alvernia.edu/maps">Official campus map</a></span></footer>
+</main>
+<script src="campus.js"></script><script src="world.js"></script><script src="art.js"></script><script src="game.js"></script>
+</body></html>
+
+
